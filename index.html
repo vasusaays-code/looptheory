@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoopTheory — Your Business on Autopilot. Intelligently.</title>
+  <meta name="description" content="LoopTheory is an AI automation agency. We automate workflows, deploy AI chatbots, and scale your operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=IBM+Plex+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SVG Filters -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <filter id="inner-shadow-dark">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1.2"/>
+        <feOffset dx="0" dy="2"/>
+        <feComposite in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="sd"/>
+        <feColorMatrix in="sd" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.7 0" result="s"/>
+        <feComposite in="s" in2="SourceGraphic" operator="over"/>
+      </filter>
+      <filter id="inner-shadow-light">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1.2"/>
+        <feOffset dx="0" dy="2"/>
+        <feComposite in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="sd"/>
+        <feColorMatrix in="sd" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0" result="s"/>
+        <feComposite in="s" in2="SourceGraphic" operator="over"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="site-header" class="site-header">
+    <div class="nav-wrap">
+      <a href="#" class="logo" aria-label="LoopTheory Home">
+        <img src="assets/logo.png" alt="LoopTheory Logo" class="site-logo-img" />
+      </a>
+
+      <nav class="desktop-nav">
+        <div class="pill-group">
+          <span class="nav-label">Navigate</span>
+          <span class="nav-divider"></span>
+          <a class="nav-link" href="#problem">Problem</a>
+          <span class="nav-divider"></span>
+          <a class="nav-link" href="#services">Services</a>
+          <span class="nav-divider"></span>
+          <a class="nav-link" href="#process">Process</a>
+          <span class="nav-divider"></span>
+          <a class="nav-link" href="#pricing">Pricing</a>
+        </div>
+        <div class="pill-single"><a class="nav-link" href="#contact">Contact</a></div>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="#contact" class="nav-cta-btn"><span>Book a Call</span></a>
+      </nav>
+
+      <div class="mobile-controls">
+        <button id="theme-toggle-mobile" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="#contact" class="nav-cta-btn"><span>Book a Call</span></a>
+        <button class="hamburger-btn" id="hamburger" aria-label="Open menu">
+          <div class="hamburger-lines"><span></span><span></span><span></span></div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay" id="mobile-nav">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <a class="nav-link" href="#problem" data-mob>Problem</a>
+    <a class="nav-link" href="#services" data-mob>Services</a>
+    <a class="nav-link" href="#process" data-mob>Process</a>
+    <a class="nav-link" href="#pricing" data-mob>Pricing</a>
+    <a class="btn btn-dark" href="#contact" data-mob style="margin-top:16px">Book a Call</a>
+  </div>
+
+  <!-- ========== EPIC HERO ========== -->
+  <section id="hero" class="epic-hero">
+    <!-- Interactive Canvas Background -->
+    <canvas id="hero-canvas" class="hero-canvas"></canvas>
+    
+    <!-- Optional: Abstract floating glass orbs for depth -->
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+
+    <div class="epic-hero-content">
+      <div class="epic-hero-inner">
+        <div class="hero-badge reveal">AI Automation Agency</div>
+        
+        <h1 class="epic-hero-title reveal reveal-children">
+          <span class="word-reveal">Put your</span>
+          <span class="word-reveal">entire business</span>
+          <span class="word-reveal">on <span class="t-accent">autopilot.</span></span>
+        </h1>
+        
+        <p class="epic-hero-sub reveal">
+          We design, build, and deploy intelligent AI systems that eliminate manual work, streamline operations, and scale your growth — effortlessly.
+        </p>
+        
+        <div class="epic-hero-actions reveal">
+          <a class="btn btn-epic btn-magnetic" href="#contact">
+            <span class="btn-epic-text">Book a Strategy Call</span>
+            <span class="btn-epic-glow"></span>
+          </a>
+          <a class="btn btn-glass-outline" href="#process">See how it works</a>
+        </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Infinite Scrolling Marquee -->
+    <div class="hero-marquee reveal">
+      <div class="hero-marquee__inner">
+        <span>Workflow Automation ✦ AI Chatbots ✦ CRM Sync ✦ Data & Analytics ✦ Custom AI Solutions ✦ Integration & APIs ✦ </span>
+        <span>Workflow Automation ✦ AI Chatbots ✦ CRM Sync ✦ Data & Analytics ✦ Custom AI Solutions ✦ Integration & APIs ✦ </span>
+      </div>
+    </div>
+    
+    <!-- Scroll indicator -->
+    <div class="hero-scroll-indicator">
+      <div class="mouse"></div>
+    </div>
+  </section>
+
+  <!-- ========== ORCHESTRATION SECTION ========== -->
+  <section id="orchestration" class="section section--cream">
+    <div class="container">
+      <div class="section__header reveal">
+        <h2 class="section__title">
+          <span class="t-dark">LoopTheory is an AI automation platform</span><br/>
+          <span class="t-faint">designed to put your entire business on autopilot</span>
+        </h2>
+      </div>
+
+      <div class="orch-wrap reveal reveal-children">
+        <div class="orch-frame">
+          <!-- Left: Orbital Radar -->
+          <div class="orch-left">
+            <div class="orbit-system">
+              <div class="orbit-center">
+                <span>LoopTheory</span>
+              </div>
+              
+              <div class="orbit-ring ring-1">
+                <div class="orbit-node node-1"><div class="node-content"><span>Workflows</span></div></div>
+                <div class="orbit-node node-2"><div class="node-content"><span>Analytics</span></div></div>
+                <div class="orbit-node node-3"><div class="node-content"><span>Reporting</span></div></div>
+              </div>
+
+              <div class="orbit-ring ring-2">
+                <div class="orbit-node node-4"><div class="node-content"><span>Chatbots</span></div></div>
+                <div class="orbit-node node-5"><div class="node-content"><span>CRM Sync</span></div></div>
+                <div class="orbit-node node-6"><div class="node-content"><span>AI Agents</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Terminal HUD -->
+          <div class="orch-right terminal-hud">
+            <div class="scanline"></div>
+            <div class="orch-tabs">
+              <span class="orch-tab orch-tab--active">Live Feed</span>
+              <span class="orch-tab">Tasks</span>
+              <span class="orch-tab">Agents</span>
+              <span class="orch-tab">Network</span>
+            </div>
+            <div class="orch-chat terminal-content">
+              <div class="chat-msg"><span class="t-faint">[SYSTEM]</span> Scanning tech stack... <br/><span class="t-accent">Audit complete.</span> Found 3 major bottlenecks in lead routing.</div>
+              <div>
+                <div class="chat-agent">
+                  <span class="chat-agent-dot bg-accent"></span>
+                  <span class="chat-agent-name">Audit Agent</span>
+                  <span class="chat-agent-desc">Mapping workflows...</span>
+                  <span class="chat-agent-badge badge-running">RUNNING</span>
+                </div>
+              </div>
+              
+              <div class="chat-user-msg terminal-bubble">Deploy an agent to automate the lead pipeline.</div>
+              
+              <div class="chat-msg"><span class="t-faint">[SYSTEM]</span> Initializing <span style="color:var(--accent-green)">CRM Agent</span>. Building automated nurture sequences and syncing with database. <strong>Awaiting your approval to go live.</strong></div>
+              <div>
+                <div class="chat-agent">
+                  <span class="chat-agent-dot bg-accent-green"></span>
+                  <span class="chat-agent-name">CRM Agent</span>
+                  <span class="chat-agent-desc">Building sequences...</span>
+                  <span class="chat-agent-badge badge-running">RUNNING</span>
+                </div>
+                <div class="chat-agent" style="margin-top:4px">
+                  <span class="chat-agent-dot bg-gray"></span>
+                  <span class="chat-agent-name">Analytics Agent</span>
+                  <span class="chat-agent-desc">Dashboard setup...</span>
+                  <span class="chat-agent-badge badge-queued">QUEUED</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLEM (BOOK CARDS) ========== -->
+  <section id="problem" class="section section--grid section--cream">
+    <div class="container">
+      <div class="section__header reveal">
+        <h2 class="section__title">
+          <span class="t-dark">Your business is bleeding.</span><br/>
+          <span class="t-faint">You just can't see where.</span>
+        </h2>
+      </div>
+      
+      <div class="book-grid reveal-children reveal">
+        <!-- Book 1 -->
+        <div class="book-wrap" data-leak="1">
+          <div class="book-card">
+            <div class="book-header">
+              <div class="book-title">Leak 01<br/>Lost Time</div>
+              <div class="book-chapter-sub">Chapter I</div>
+            </div>
+            <img class="book-image" src="assets/leak-1.jpg" alt="Lost Time" />
+            <div class="book-footer">
+              <span>By LoopTheory</span>
+              <span>2024</span>
+            </div>
+          </div>
+          <!-- Glass Shelf overlay -->
+          <div class="book-glass-shelf"></div>
+          <div class="book-shelf-text">Click to read chapter (I)</div>
+        </div>
+        
+        <!-- Book 2 -->
+        <div class="book-wrap" data-leak="2">
+          <div class="book-card">
+            <div class="book-header">
+              <div class="book-title">Leak 02<br/>Disconnected Tools</div>
+              <div class="book-chapter-sub">Chapter II</div>
+            </div>
+            <img class="book-image" src="assets/leak-2.jpg" alt="Disconnected Tools" />
+            <div class="book-footer">
+              <span>By LoopTheory</span>
+              <span>2024</span>
+            </div>
+          </div>
+          <div class="book-glass-shelf"></div>
+          <div class="book-shelf-text">Click to read chapter (II)</div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book-wrap" data-leak="3">
+          <div class="book-card">
+            <div class="book-header">
+              <div class="book-title">Leak 03<br/>Scaling Without Systems</div>
+              <div class="book-chapter-sub">Chapter III</div>
+            </div>
+            <img class="book-image" src="assets/leak-3.jpg" alt="Scaling Without Systems" />
+            <div class="book-footer">
+              <span>By LoopTheory</span>
+              <span>2024</span>
+            </div>
+          </div>
+          <div class="book-glass-shelf"></div>
+          <div class="book-shelf-text">Click to read chapter (III)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAKS MODAL -->
+  <div class="leak-modal" id="leak-modal">
+    <div class="leak-modal__overlay" id="leak-modal-overlay"></div>
+    <div class="leak-modal__content">
+      <button class="leak-modal__close" id="leak-modal-close">✕</button>
+      <div class="leak-modal__inner">
+        <h3 class="leak-modal__title" id="leak-modal-title"></h3>
+        <p class="leak-modal__text" id="leak-modal-text"></p>
+        <img class="leak-modal__img" id="leak-modal-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section section--cream">
+    <div class="container">
+      <div class="section__header reveal">
+        <h2 class="section__title">
+          <span class="t-dark">Everything you need to automate your business</span><br/>
+          <span class="t-faint">from workflows to AI-powered intelligence</span>
+        </h2>
+        <p class="section__sub">We design, build, and deploy custom AI automations that integrate seamlessly into your existing stack.</p>
+      </div>
+      <div class="services-grid reveal-children reveal">
+        <div class="service-card"><div class="service-card__num-ring"><span>01</span></div><div class="service-card__icon">⚡</div><h3 class="service-card__title">Workflow Automation</h3><p class="service-card__text">Streamline repetitive processes end-to-end. From lead intake to invoice generation — fully automated.</p></div>
+        <div class="service-card"><div class="service-card__num-ring"><span>02</span></div><div class="service-card__icon">🤖</div><h3 class="service-card__title">AI Chatbots & Assistants</h3><p class="service-card__text">Deploy intelligent chatbots that handle queries 24/7, qualify leads, and book meetings automatically.</p></div>
+        <div class="service-card"><div class="service-card__num-ring"><span>03</span></div><div class="service-card__icon">🎯</div><h3 class="service-card__title">CRM Automation</h3><p class="service-card__text">Never miss a lead. Auto-enrich contacts, nurture pipelines, and trigger follow-ups with AI precision.</p></div>
+        <div class="service-card"><div class="service-card__num-ring"><span>04</span></div><div class="service-card__icon">📊</div><h3 class="service-card__title">Data & Analytics</h3><p class="service-card__text">Real-time dashboards powered by AI. Surface insights, detect anomalies, and make data-driven decisions faster.</p></div>
+        <div class="service-card"><div class="service-card__num-ring"><span>05</span></div><div class="service-card__icon">🧠</div><h3 class="service-card__title">Custom AI Solutions</h3><p class="service-card__text">Bespoke AI models for your unique needs. From document processing to predictive analytics.</p></div>
+        <div class="service-card"><div class="service-card__num-ring"><span>06</span></div><div class="service-card__icon">🔌</div><h3 class="service-card__title">Integration & APIs</h3><p class="service-card__text">Connect your entire tech stack. Zapier, Make, custom APIs — we make your tools talk to each other.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section id="process" class="section section--white">
+    <div class="container">
+      <div class="section__header reveal">
+        <h2 class="section__title">
+          <span class="t-dark">From chaos to clockwork</span><br/>
+          <span class="t-faint">in 3 simple steps</span>
+        </h2>
+        <p class="section__sub">Our proven process takes you from overwhelmed to optimized — fast.</p>
+      </div>
+      <div class="process-grid reveal">
+        <div class="process-card">
+          <div class="process-card__num">1</div>
+          <h3 class="process-card__title">Map Your Chaos</h3>
+          <p class="process-card__text">We audit your workflows, find the bottlenecks, and identify exactly where AI can save you the most time and money.</p>
+          <div class="process-line hide-mobile"></div>
+        </div>
+        <div class="process-card">
+          <div class="process-card__num">2</div>
+          <h3 class="process-card__title">We Build & Launch</h3>
+          <p class="process-card__text">Our team designs custom automations, integrates them with your existing tools, tests thoroughly, and goes live.</p>
+          <div class="process-line hide-mobile"></div>
+        </div>
+        <div class="process-card">
+          <div class="process-card__num">3</div>
+          <h3 class="process-card__title">You Save & Scale</h3>
+          <p class="process-card__text">Watch hours come back. Watch costs drop. Watch your business grow — with AI handling the heavy lifting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section id="pricing" class="section section--cream">
+    <div class="container">
+      <div class="section__header reveal">
+        <h2 class="section__title">
+          <span class="t-dark">Simple, transparent pricing</span><br/>
+          <span class="t-faint">choose the plan that fits your growth</span>
+        </h2>
+        <p class="section__sub">No hidden fees. No long-term lock-ins. Cancel anytime.</p>
+      </div>
+      <div class="pricing-grid reveal-children reveal">
+        <!-- Starter -->
+        <div class="pricing-card">
+          <div class="pricing-card__plan">Starter</div>
+          <div class="pricing-card__price">$997<span class="pricing-card__price-suffix">/mo</span></div>
+          <p class="pricing-card__desc">For small teams getting started with AI automation.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Up to 3 workflow automations</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>1 AI chatbot deployment</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Email support</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Monthly optimization review</span></div>
+          </div>
+          <a class="btn btn-outline btn-full" href="#contact">Get Started</a>
+        </div>
+        <!-- Growth -->
+        <div class="pricing-card pricing-card--pop" style="position:relative">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-card__plan">Growth</div>
+          <div class="pricing-card__price">$2,497<span class="pricing-card__price-suffix">/mo</span></div>
+          <p class="pricing-card__desc">For scaling businesses that need serious AI firepower.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Up to 10 workflow automations</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>3 AI chatbot deployments</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Full CRM automation</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Priority support</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Weekly optimization reviews</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Custom integrations</span></div>
+          </div>
+          <a class="btn btn-dark btn-full" href="#contact">Get Started</a>
+        </div>
+        <!-- Enterprise -->
+        <div class="pricing-card">
+          <div class="pricing-card__plan">Enterprise</div>
+          <div class="pricing-card__price">Custom</div>
+          <p class="pricing-card__desc">For companies going all-in on AI automation.</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Unlimited automations</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Dedicated AI strategist</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Custom AI model development</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>24/7 priority support</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SLA guarantees</span></div>
+            <div class="pricing-feature"><span class="pricing-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6L5 8.5L9.5 4" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>White-glove onboarding</span></div>
+          </div>
+          <a class="btn btn-outline btn-full" href="#contact">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER CTA ========== -->
+  <section id="contact" class="footer-cta-section">
+    <div class="container text-center reveal reveal-children">
+      <h2 class="footer-cta__title">
+        <span class="t-dark">Run your entire business</span><br/>
+        <span class="t-faint">with AI agents</span>
+      </h2>
+      <p class="footer-cta__sub">Book a free strategy call. We'll map your chaos and show you exactly what AI can automate.</p>
+      <a class="btn btn-dark btn-lg" href="mailto:hello@looptheory.co">Book a Free Strategy Call</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <img src="assets/logo.png" alt="LoopTheory Logo" class="site-logo-img" style="height: 20px;" />
+          <span class="footer__copy">© 2025 LoopTheory. All rights reserved.</span>
+        </div>
+        <nav class="footer__links">
+          <a class="footer__link" href="#services">Services</a>
+          <a class="footer__link" href="#process">Process</a>
+          <a class="footer__link" href="#pricing">Pricing</a>
+          <a class="footer__link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING AUDIO ========== -->
+  <button id="bg-audio-toggle" class="audio-toggle-btn" aria-label="Toggle background music">
+    <div class="eq-bars">
+      <span class="eq-bar eq-bar-1"></span>
+      <span class="eq-bar eq-bar-2"></span>
+      <span class="eq-bar eq-bar-3"></span>
+      <span class="eq-bar eq-bar-4"></span>
+    </div>
+  </button>
+  <audio id="bg-audio">
+    <source src="assets/bg-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
